@@ -1,0 +1,40 @@
+# Secrets & local environment files (NEVER commit API keys or tokens)
+.env
+.env.*
+*api-key*
+*.key
+
+# Rendered video, bundles, split parts, shards, stills & temp outputs (MP4 published via GitHub Releases)
+out/*.mp4
+out/*.mov
+out/*.webm
+out/*.mkv
+out/*.tar.gz
+out/colab-bundle.part*
+out/colab-dl/
+out/frames/
+out/shards/
+out/stills/
+out/tmp/
+
+# Generated TTS clips, ASR audit, procedural SFX, intermediate masters & third-party BGM track
+audio/vo/
+audio/vo-audit.json
+audio/vo-audit-reel.mp3
+audio/master-*
+audio/sfx/
+audio/MIMI - Mashmary (Off Vocal).mp3
+
+# Large local showcase source video & extracted 60fps frame sequences (reconstructed by prepare-assets / ffmpeg)
+assets/showcase/honkai3-frames/
+assets/showcase/honkai3-source.mp4
+
+# Dependencies, temporary directories, Python bytecode & logs
+node_modules/
+__pycache__/
+*.pyc
+tmp/
+.tmp/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,105 @@
+{
+  "projectSlug": "agy-market-v231-promo",
+  "title": "AGY Market v2.3.1 × Antigravity 近一月更新适配宣传片",
+  "targetVersion": "v2.3.1",
+  "pluginVersion": "2.3.1",
+  "prismVersion": "v2.6.0",
+  "antigravityVersionRange": "v2.34.0–v2.43.1",
+  "language": "zh-CN",
+  "resolution": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60
+  },
+  "stillCount": 15,
+  "outputMp4": "out/agy-market-v231-promo.mp4",
+  "outputSrt": "out/agy-market-v231-promo.srt",
+  "covers": {
+    "16x9": "covers/cover-16x9.png",
+    "4x3": "covers/cover-4x3.png"
+  },
+  "bgmPath": "audio/MIMI - Mashmary (Off Vocal).mp3",
+  "bgmCredits": "MIMI (mimi_music) - マシュマリー / Mashmary (Off Vocal)",
+  "bgmStartSec": 38.11,
+  "bgmStartAnchorStatus": "measured-downbeat",
+  "bgmBpm": 181.99,
+  "outroPadSec": 2.4,
+  "outroFadeSec": 2.5,
+  "tts": {
+    "provider": "fish-audio",
+    "endpoint": "https://api.fish.audio/v1/tts",
+    "model": "s3-pro-free",
+    "referenceId": "0f08cacd3e354471a4b94dd00b4cc4a3",
+    "defaultSpeed": 1.06,
+    "voiceStyle": "clean-narration",
+    "language": "zh-CN"
+  },
+  "installCommand": "npx --yes github:azwosile/agy-market",
+  "release": {
+    "repo": "azwosile/agy-market-v231-promo",
+    "tag": "v1.0.0",
+    "targetBranch": "main",
+    "title": "AGY Market v2.3.1 × Antigravity Update Showcase Video, Covers & Subtitles (v1.0.0)",
+    "description": "Bilibili showcase video studio for AGY Market v2.3.1 & Antigravity v2.34–v2.43.1 adaptation (WebGL2 + CSS3D + Fish Audio s3-pro-free + Colab GPU)"
+  },
+  "repos": {
+    "market": "https://github.com/azwosile/agy-market",
+    "catalog": "https://github.com/azwosile/agy-market-catalog",
+    "prism": "https://github.com/azwosile/agy-wallpaper-prism",
+    "videoStudio": "https://github.com/azwosile/agy-market-v231-promo"
+  },
+  "catalogEndpoints": {
+    "indexUrl": "https://azwosile.github.io/agy-market-catalog/index.json",
+    "unverifiedIndexUrl": "https://azwosile.github.io/agy-market-catalog/unverified-index.json",
+    "readmesUrl": "https://azwosile.github.io/agy-market-catalog/readmes.json"
+  },
+  "metrics": {
+    "snapshotVerifiedAt": "2026-12-28T11:00:08Z",
+    "totalPlugins": 1366,
+    "track1Verified": 60,
+    "track2Community": 1306,
+    "nativeTheme": 127,
+    "nativeThemeWallpapers": 125,
+    "mcpApp": 63,
+    "reviewReasons": 98,
+    "reviewReasonsLocalHooks": 97,
+    "reviewReasonsMcpVariables": 3,
+    "scheduledAutomation": 0,
+    "officialReservedSlugs": 176,
+    "builtInSkills": 21,
+    "capabilityBadgeCategories": 10,
+    "maximizedBottomClearancePx": 124
+  },
+  "chapters": [
+    {
+      "act": 1,
+      "fallbackSec": 0,
+      "title": "Antigravity 近一月更新与 AGY Market v2.3.1"
+    },
+    {
+      "act": 2,
+      "fallbackSec": 15,
+      "title": "Obsidian Aurora 界面与 1,366 款开源目录"
+    },
+    {
+      "act": 3,
+      "fallbackSec": 25,
+      "title": "核心亮点：v2.43 原生 /theme 社区主题画廊"
+    },
+    {
+      "act": 4,
+      "fallbackSec": 50,
+      "title": "浅色模式、十类能力徽章与 Agent Plugins 1.1"
+    },
+    {
+      "act": 5,
+      "fallbackSec": 69,
+      "title": "176 官方防撞、宽屏避让与 Prism v2.6.0 共存"
+    },
+    {
+      "act": 6,
+      "fallbackSec": 89,
+      "title": "一键升 v2.3.1、一行 npx 安装与开源仓库"
+    }
+  ]
+}

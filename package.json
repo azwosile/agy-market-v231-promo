@@ -1,0 +1,25 @@
+{
+  "name": "agy-market-v231-promo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "assets:prepare": "node scripts/prepare-assets.mjs",
+    "sfx:generate": "node scripts/generate-sfx.mjs",
+    "tts:generate": "node scripts/generate-tts.mjs",
+    "tts:audit": "node -e \"import('node:fs').then(async ({existsSync})=>{const {spawnSync}=await import('node:child_process');const p=process.env.PYTHON_BIN||['../agy-video-notes/.venv/Scripts/python.exe','../agy-video-notes/.venv/bin/python','.venv/Scripts/python.exe','.venv/bin/python'].find(c=>existsSync(c))||'python';const r=spawnSync(p,['scripts/audit-tts.py',...process.argv.slice(1)],{stdio:'inherit'});process.exit(r.status??1);})\"",
+    "audio:mix": "node scripts/mix-audio.mjs",
+    "srt:export": "node scripts/export-srt.mjs",
+    "privacy:check": "node scripts/check-privacy.mjs",
+    "colab:pack": "node scripts/pack-colab-bundle.mjs",
+    "covers:render": "node scripts/render-covers.mjs",
+    "video:render": "node scripts/render-video.mjs",
+    "showcase:serve": "node assets/showcase/showcase-server.mjs --listen",
+    "release:chapters": "node scripts/publish-release.mjs --print-chapters",
+    "release:dry-run": "node scripts/publish-release.mjs --dry-run",
+    "release:publish": "node scripts/publish-release.mjs"
+  }
+}
